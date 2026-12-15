@@ -234,13 +234,13 @@ footer {
 
 /* 左側の領域 */
 .left-column {
-    flex: 1;
+    flex: 7;
     min-width: 0;
 }
 
 /* 右側の領域 */
 .right-column {
-    flex: 1;
+    flex: 3;
     min-width: 0;
 }
 
