@@ -266,7 +266,8 @@ footer {
 
 
 
-object {
+embed {
     width: 100%;
-    height: 700px;
+    aspect-ratio: 210 / 297;
+    height: auto;
 }
