@@ -264,10 +264,8 @@ footer {
 }
 
 
-
-
 embed {
-    width: 100%;
-    aspect-ratio: 210 / 297;
-    height: auto;
+   width: 100%;
+   aspect-ratio: 210 / 297;
+   height: auto;
 }
