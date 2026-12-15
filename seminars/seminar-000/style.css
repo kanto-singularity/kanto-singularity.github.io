@@ -219,3 +219,46 @@ footer {
         font-size: 0.85rem;
     }
 }
+
+
+
+/*-----
+左右に分割するやつ
+------\*/
+/* 左右に分割する領域 */
+.two-columns {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+/* 左側の領域 */
+.left-column {
+    flex: 1;
+    min-width: 0;
+}
+
+/* 右側の領域 */
+.right-column {
+    flex: 1;
+    min-width: 0;
+}
+
+/* PDFの表示設定 */
+.right-column iframe {
+    width: 100%;
+    height: 700px;
+    border: none;
+}
+
+/* スマートフォンへの対応 */
+@media (max-width: 768px) {
+    .two-columns {
+        flex-direction: column;
+    }
+
+    .left-column,
+    .right-column {
+        width: 100%;
+    }
+}
